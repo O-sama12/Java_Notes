@@ -54,6 +54,13 @@ System.out.printf("Score: %d", 95);    // Output: Score: 95
 ```
 ### Comments and Naming Conventions
 There are 3 types of comments:
-- Single Line : //
-- Multi line : /* */
-- JavaDoc
+- Single Line : // (Used for quick inline code)
+- Multi line : /* */ (Used to block out larger explanations or disable code)
+- JavaDoc: /** ... */ (Used above classes/methods to generate HTML documentation)
+
+| Elements | Conventions | Examples |
+| --- | --- | --- |
+| Classes & Interfaces | PascalCase | `BankAccount` |
+| Methods & Variables | camelCase | `calculateSimpleInterest()` |
+| Constants | UPPER_SNAKE_CASE | `MAX_SPEED` |
+| Packages | lowercase | `com.company.project;` |
